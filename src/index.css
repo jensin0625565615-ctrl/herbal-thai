@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Sarabun', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #F7F5EA;
+    color: #263238;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Bai Jamjuree', 'Sarabun', sans-serif;
+  }
+}
+
+/* Custom subtle scrollbar matching natural stone tones */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F5EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D2C4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A290;
+}

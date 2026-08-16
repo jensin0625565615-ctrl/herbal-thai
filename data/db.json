@@ -1,0 +1,737 @@
+{
+  "recipes": [
+    {
+      "recipe_name": "น้ำมันนวดคลายกล้ามเนื้อ",
+      "short_description": "น้ำมันนวดคลายกล้ามเนื้อ คลายเส้น",
+      "category_id": "cat-external",
+      "ingredients": [
+        {
+          "herb_name": "ไพล",
+          "quantity": "400",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ขมิ้น",
+          "quantity": "100",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ขิง",
+          "quantity": "100",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "กานพลู",
+          "quantity": "10",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "อบเชย",
+          "quantity": "25",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำมันมะพร้าว",
+          "quantity": "2",
+          "unit": "ลิตร",
+          "note": ""
+        }
+      ],
+      "preparation_method": "ตำส่วนผสมทุกอย่างให้ละเอียวด น้ำมันมะพร้าวตั้งไฟให้ร้อนใส่ส่วนผสมลงเคี่ยวไฟอ่อนๆ",
+      "dosage": "ใช้ทานวดบริเวณที่มีอาการ ได้บ่อยครั้งตามต้องการ",
+      "benefits": [
+        "บรรเทาอาการปวดเมื่อยกล้ามเนื้อ"
+      ],
+      "special_groups": [
+        "เด็ก",
+        "ผู้แพ้สมุนไพร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786680811347",
+          "url": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786680811347.jpg",
+          "filename": "น้ำมันนวดคลายกล้ามเนื้อ.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.586Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786680811347",
+      "created_at": "2026-08-14T04:13:31.347Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "อายุวัฒนะ",
+      "short_description": "บำรุงร่างกายสุขภาพแข็งแรง",
+      "category_id": "cat-wellness",
+      "ingredients": [
+        {
+          "herb_name": "กระเทียมผง",
+          "quantity": "30",
+          "unit": "กรัม",
+          "note": "ร้านสมุนไพร"
+        },
+        {
+          "herb_name": "กระชายผง",
+          "quantity": "30",
+          "unit": "กรัม",
+          "note": "ร้านสมุนไพร"
+        },
+        {
+          "herb_name": "พริกไทยผง",
+          "quantity": "30",
+          "unit": "กรัม",
+          "note": "ร้านค้าทั่วไป"
+        },
+        {
+          "herb_name": "หัวแห้วหมูผง",
+          "quantity": "30",
+          "unit": "กรัม",
+          "note": "ร้านสมุนไพร"
+        },
+        {
+          "herb_name": "ดีปลีผง",
+          "quantity": "30",
+          "unit": "กรัม",
+          "note": "ร้านสมุนไพร"
+        },
+        {
+          "herb_name": "น้ำผึ้ง",
+          "quantity": "",
+          "unit": "",
+          "note": ""
+        }
+      ],
+      "preparation_method": "นำส่วนผสมทุกอย่าง ผสมกับน้ำผึ้งปั้นลูกกลอนเท่าเม็ดมะเขือพวง",
+      "dosage": "กินก่อนอาหารเช้า / เย็น ครั้งละ 1 เม็ด",
+      "benefits": [
+        "บำรุงสุขภาพร่างกายแข็งแรง เลือดลมดี ขับถ่ายดี ตาดี หลับดี"
+      ],
+      "contraindications": [
+        "ผู้ที่เป็นโรคหัวใจ",
+        "หญิงตั้งครรภ์",
+        "เด็กต่ำกว่า 12 ปี"
+      ],
+      "special_groups": [
+        "เด็ก",
+        "ผู้แพ้สมุนไพร",
+        "หญิงตั้งครรภ์",
+        "หญิงให้นมบุตร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786681258038",
+          "url": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786681258038.jpg",
+          "filename": "อายุวัฒนะ_น้ำผึ้งสมุนไพร.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786681258038",
+      "created_at": "2026-08-14T04:20:58.038Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "มะกรูดดีท็อก จิบแล้วจบ",
+      "short_description": "ลดไขมันหน้าท้อง ริดสีดวง ล้างลำไส้",
+      "category_id": "cat-digestive",
+      "ingredients": [
+        {
+          "herb_name": "มะกรูด",
+          "quantity": "20",
+          "unit": "ลูก",
+          "note": "ลูกใหญ่"
+        },
+        {
+          "herb_name": "น้ำ",
+          "quantity": "4",
+          "unit": "ลิตร",
+          "note": ""
+        },
+        {
+          "herb_name": "เกลือ",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        }
+      ],
+      "preparation_method": "มะกรูดล้างน้ำหั่นแว่นบางๆ เอาเม็ดออก ต้มกับน้ำใส่เกลือ เคี่ยวไฟให้เปื่อยน้ำงวด นำมาปั่นแล้วกรอง",
+      "dosage": "1 ช้อนโต๊ะ ก่อนอาหารเช้า / เย็น\nธาตุหนัก 30-50 ซีซี ก่อนอาหารเช้า / เย็น",
+      "benefits": [
+        "ล้างลำไส้ ไขมันหน้าท้อง ไขมันเกาะตับ ริดสีดวงทวาร"
+      ],
+      "contraindications": [
+        "หญิงตั้งครรภ์",
+        "เด็กอายุต่ำกว่า 12 ปี",
+        "ผู้ฟอกไต"
+      ],
+      "special_groups": [
+        "เด็ก",
+        "ผู้มีโรคประจำตัว",
+        "ผู้แพ้สมุนไพร",
+        "หญิงตั้งครรภ์"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786683160478",
+          "url": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786683160478.jpg",
+          "filename": "มะกรูดดีท็อก_มะกรูดสด.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786683160478",
+      "created_at": "2026-08-14T04:52:40.478Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "น้ำยาบ้วนปาก",
+      "short_description": "น้ำยาบ้วนปาก ป้องกันกลิ่นปาก เหงือกอักเสบ",
+      "category_id": "cat-1786682734810",
+      "ingredients": [
+        {
+          "herb_name": "เปลือกข่อย",
+          "quantity": "100",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำ",
+          "quantity": "2",
+          "unit": "ลิตร",
+          "note": ""
+        },
+        {
+          "herb_name": "เกลือ",
+          "quantity": "",
+          "unit": "",
+          "note": ""
+        }
+      ],
+      "preparation_method": "ตำเปลือกข่อยแล้วต้มกับน้ำ 30 นาที กรองกาก เอาน้ำผสมเกลือเล็กน้อย",
+      "dosage": "ใช้อมบ้วนปากได้บ่อยตามต้องการ",
+      "benefits": [
+        "ระงับกลิ่นปาก เหงือกบวมอักเสบ รำมะนาด ล้างแผล"
+      ],
+      "special_groups": [
+        "ผู้แพ้สมุนไพร",
+        "เด็ก"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786682734945",
+          "url": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786682734945.jpg",
+          "filename": "น้ำยาบ้วนปาก_เปลือกข่อย.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786682734945",
+      "created_at": "2026-08-14T04:45:34.945Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "ล้างพิษตับ",
+      "short_description": "ล้างสารพิษในพิษ ดีท็อกตับ",
+      "category_id": "cat-digestive",
+      "ingredients": [
+        {
+          "herb_name": "ขมิ้นผง",
+          "quantity": "1",
+          "unit": "ช้อนชา",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำมะนาว",
+          "quantity": "1/2",
+          "unit": "ลูก",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำผึ้ง",
+          "quantity": "1",
+          "unit": "ช้อนชา",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำอุ่น",
+          "quantity": "60",
+          "unit": "ซีซี",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำมันมะกอก",
+          "quantity": "1",
+          "unit": "ช้อนชา",
+          "note": "extra vergin"
+        }
+      ],
+      "preparation_method": "นำส่วนผสมทั้งหมดผสมในแก้ว คนให้เข้ากัน",
+      "dosage": "ดื่มตอนท้องว่าง 15 วัน หยุด 7 วัน แล้วทำดื่มใหม่",
+      "benefits": [
+        "ล้างสารพิษตับ ดีท็อกตับ"
+      ],
+      "special_groups": [
+        "เด็ก",
+        "ผู้แพ้สมุนไพร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786682374596",
+          "url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786682374596.jpg",
+          "filename": "ล้างพิษตับ_ขมิ้นมะนาวน้ำมันมะกอก.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786682374596",
+      "created_at": "2026-08-14T04:39:34.596Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "ผอมแห้งแรงน้อย",
+      "short_description": "แก้อาการผอมแห้ง แรงน้อย",
+      "category_id": "cat-wellness",
+      "ingredients": [
+        {
+          "herb_name": "ข้าวสารคั่ว",
+          "quantity": "100",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "พริกไทย",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        },
+        {
+          "herb_name": "เกลือ",
+          "quantity": "1",
+          "unit": "ช้อนชา",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำผึ้ง",
+          "quantity": "",
+          "unit": "",
+          "note": ""
+        }
+      ],
+      "preparation_method": "นำข้าวสารไปคั่วให้เหลืองกรอบ แล้วตำให้ละเอียด พริกไทย เกลือ ตำให้ละเอียด นำทั้งหมดมาผสมกับน้ำผึ้งปั้นลูกกลอน",
+      "dosage": "กินก่อนอาหารเช้า / เย็น ครั้งละ 1 เม็ด",
+      "benefits": [
+        "แก้อาการผอมแห้งแรงน้อย มีน้ำมีนวลแข็งแรง"
+      ],
+      "special_groups": [
+        "ผู้แพ้สมุนไพร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786682044746",
+          "url": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786682044746.jpg",
+          "filename": "ผอมแห้งแรงน้อย_ข้าวสารคั่ว.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786682044746",
+      "created_at": "2026-08-14T04:34:04.746Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "แก้อาการนอนไม่หลับ",
+      "short_description": "แก้อาการนอนไม่หลับ",
+      "category_id": "cat-wellness",
+      "ingredients": [
+        {
+          "herb_name": "มะตูม",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        },
+        {
+          "herb_name": "พริกไทย",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        },
+        {
+          "herb_name": "ขมิ้น",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        },
+        {
+          "herb_name": "บอระเพ็ด",
+          "quantity": "1",
+          "unit": "ช้อนโต๊ะ",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำผึ้ง",
+          "quantity": "",
+          "unit": "",
+          "note": ""
+        }
+      ],
+      "preparation_method": "ตำส่วนผสมทั้งหมดให้ละเอียด ผสมกับน้ำผึ้งปั้นลูกกลอน",
+      "dosage": "ทานก่อนนอน วันละ 1 เม็ด",
+      "benefits": [
+        "แก้อาการนอนไม่หลับ"
+      ],
+      "special_groups": [
+        "เด็ก",
+        "ผู้แพ้สมุนไพร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786681769014",
+          "url": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786681769014.jpg",
+          "filename": "แก้อาการนอนไม่หลับ_ชามะตูมบอระเพ็ด.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786681769014",
+      "created_at": "2026-08-14T04:29:29.014Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "เลิกบุหรี่",
+      "short_description": "ลดอาการสูบบุหรี่ ช่วยลดการสูบบุหรี่",
+      "category_id": "cat-wellness",
+      "ingredients": [
+        {
+          "herb_name": "มะนาว",
+          "quantity": "1",
+          "unit": "ผลใหญ่",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำอุ่น",
+          "quantity": "60",
+          "unit": "ซีซี",
+          "note": ""
+        }
+      ],
+      "preparation_method": "ปอกผิวมะนาว ตำละเอียดผสมกับน้ำอุ่น",
+      "dosage": "ดื่มวันละ 60 ซีซี วันละ 1 ครั้ง 30 วัน",
+      "benefits": [
+        "ลดการสูบบุหรี่ ช่วยเลิกบุหรี่"
+      ],
+      "special_groups": [],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786681516550",
+          "url": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786681516550.jpg",
+          "filename": "เลิกบุหรี่_มะนาวสด.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786681516550",
+      "created_at": "2026-08-14T04:25:16.550Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    },
+    {
+      "recipe_name": "น้ำมันทาผิวหนัง สะเก็ดเงิน",
+      "short_description": "บรรเทาอาการผิวหนัง สะเก็ดเงิน",
+      "category_id": "cat-external",
+      "ingredients": [
+        {
+          "herb_name": "ใบบอระเพ็ด",
+          "quantity": "50",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ใบย่านาง",
+          "quantity": "50",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ใบฟ้าทะลายโจร",
+          "quantity": "50",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ใบสะเดา",
+          "quantity": "50",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "ขมิ้นชัน",
+          "quantity": "50",
+          "unit": "กรัม",
+          "note": ""
+        },
+        {
+          "herb_name": "น้ำมันมะพร้าว",
+          "quantity": "2",
+          "unit": "ลิตร",
+          "note": ""
+        }
+      ],
+      "preparation_method": "ล้างสมุนไพร นำมาหั่นฝอยแล้วตำให้ละเอียด น้ำมันมะพร้าวตั้งไฟใส่ส่วนผสมเคี่ยวไฟอ่อนๆ  แล้วกรองกาก",
+      "dosage": "ทาผิวหนังที่มีอาการเช้า / เย็น",
+      "benefits": [
+        "บรรเทาผิวหนังที่มีอาการ สะเก็ดเงิน"
+      ],
+      "special_groups": [
+        "ผู้แพ้สมุนไพร"
+      ],
+      "source_type": [
+        "ตำรา",
+        "ภูมิปัญญาท้องถิ่น",
+        "ผู้เชี่ยวชาญ",
+        "แหล่งข้อมูลอื่น"
+      ],
+      "source_name": "วัดคีรีวงก์",
+      "source_note": "หลังสวน จ.ชุมพร",
+      "images": [
+        {
+          "id": "img-rec-1786683800377",
+          "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80",
+          "storage_path": "herbal_recipes/rec-1786683800377.jpg",
+          "filename": "น้ำมันทาผิวหนัง_สะเก็ดเงิน.jpg",
+          "category": "cover",
+          "is_cover": true,
+          "uploaded_at": "2026-08-14T08:55:39.587Z",
+          "uploaded_by": "super_admin"
+        }
+      ],
+      "status": "published",
+      "id": "rec-1786683800377",
+      "created_at": "2026-08-14T05:03:20.377Z",
+      "updated_at": "2026-08-14T08:55:39.587Z",
+      "created_by": "Phra Jensin (พระเจนศิลป์)",
+      "updated_by": "Phra Jensin (พระเจนศิลป์)"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-digestive",
+      "name": "ระบบทางเดินอาหาร",
+      "description": "ตำรับยาสมุนไพรสำหรับบรรเทาอาการท้องอืด ท้องเฟ้อ จุกเสียด และช่วยย่อยอาหาร",
+      "icon": "Utensils"
+    },
+    {
+      "id": "cat-respiratory",
+      "name": "ระบบทางเดินหายใจ",
+      "description": "ตำรับแก้ไอ ขับเสมหะ บรรเทาอาการเจ็บคอ และหวัดคัดจมูก",
+      "icon": "Wind"
+    },
+    {
+      "id": "cat-pain-relief",
+      "name": "บรรเทาอาการปวด",
+      "description": "ตำรับยาสมุนไพรบรรเทาอาการปวดเมื่อย ยอก ปวดศีรษะ และปวดข้อ",
+      "icon": "Activity"
+    },
+    {
+      "id": "cat-fever-cold",
+      "name": "ไข้และอาการหวัด",
+      "description": "ตำรับยาสมุนไพรลดไข้ แก้ตัวร้อน และบรรเทาอาการหวัด",
+      "icon": "Thermometer"
+    },
+    {
+      "id": "cat-skin",
+      "name": "ผิวหนัง",
+      "description": "ตำรับยาสมุนไพรใช้ภายนอกแก้ผื่นคัน แผลน้ำร้อนลวก และแมลงสัตว์กัดต่อย",
+      "icon": "ShieldAlert"
+    },
+    {
+      "id": "cat-tonic",
+      "name": "บำรุงร่างกาย",
+      "description": "ตำรับยาบำรุงธาตุ บำรุงกำลัง บำรุงโลหิต และสร้างภูมิต้านทาน",
+      "icon": "HeartPulse"
+    },
+    {
+      "id": "cat-wellness",
+      "name": "สมุนไพรเพื่อสุขภาพ",
+      "description": "ชาสมุนไพรและเครื่องดื่มสมุนไพรเพื่อการดูแลสุขภาพประจำวัน",
+      "icon": "Coffee"
+    },
+    {
+      "id": "cat-external",
+      "name": "สมุนไพรใช้ภายนอก",
+      "description": "ยาประคบ ยาพอก ยาหม่องสมุนไพร และน้ำมันสมุนไพร",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "cat-folk",
+      "name": "ตำรับพื้นบ้าน",
+      "description": "ตำรับยาสมุนไพรภูมิปัญญาท้องถิ่นที่ถ่ายทอดจากหมอพื้นบ้าน",
+      "icon": "BookOpen"
+    },
+    {
+      "id": "cat-others",
+      "name": "อื่นๆ",
+      "description": "ตำรับยาสมุนไพรหมวดหมู่อื่นๆ",
+      "icon": "Folder"
+    },
+    {
+      "id": "cat-1786682734810",
+      "name": "อนามัยช่องปาก",
+      "icon": "Folder"
+    }
+  ],
+  "users": [
+    {
+      "uid": "usr-admin-1",
+      "email": "jensin0625565615@gmail.com",
+      "display_name": "Phra Jensin (พระเจนศิลป์)",
+      "role": "super_admin",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80",
+      "password": "admin1234"
+    },
+    {
+      "uid": "usr-editor-1",
+      "email": "editor@herbal.go.th",
+      "display_name": "เจ้าหน้าที่เรียบเรียงข้อมูล (Editor)",
+      "role": "editor",
+      "avatar_url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80",
+      "password": "admin1234"
+    },
+    {
+      "uid": "usr-reviewer-1",
+      "email": "reviewer@herbal.go.th",
+      "display_name": "ผู้เชี่ยวชาญตรวจสอบตำรับ (Reviewer)",
+      "role": "reviewer",
+      "avatar_url": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80",
+      "password": "admin1234"
+    }
+  ],
+  "auditLogs": [],
+  "deletedRecipeIds": [
+    "rec-7",
+    "rec-1",
+    "rec-2",
+    "rec-3",
+    "rec-4",
+    "rec-5",
+    "rec-6",
+    "rec-1786552868324",
+    "rec-1786552760857"
+  ],
+  "updatedAt": "2026-08-14T08:55:39.587Z"
+}

@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "HerbalRecipe": {
+      "title": "HerbalRecipe",
+      "description": "Thai traditional herbal medicine recipe entry",
+      "type": "object",
+      "properties": {
+        "recipe_name": { "type": "string", "minLength": 2, "maxLength": 150 },
+        "short_description": { "type": "string", "maxLength": 500 },
+        "category_id": { "type": "string", "maxLength": 100 },
+        "preparation_method": { "type": "string", "minLength": 10, "maxLength": 5000 },
+        "dosage": { "type": "string", "minLength": 5, "maxLength": 2000 },
+        "benefits": { "type": "array" },
+        "contraindications": { "type": "array" },
+        "warnings": { "type": "array" },
+        "drug_interactions": { "type": "string", "maxLength": 1000 },
+        "special_groups": { "type": "array" },
+        "source_type": { "type": "array" },
+        "source_name": { "type": "string", "maxLength": 200 },
+        "source_url": { "type": "string", "maxLength": 500 },
+        "source_note": { "type": "string", "maxLength": 500 },
+        "images": { "type": "array" },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "pending_review", "published", "archived"]
+        },
+        "created_at": { "type": "string" },
+        "updated_at": { "type": "string" },
+        "created_by": { "type": "string" },
+        "updated_by": { "type": "string" }
+      },
+      "required": ["recipe_name", "short_description", "category_id", "preparation_method", "dosage", "benefits", "status"]
+    },
+    "HerbalCategory": {
+      "title": "HerbalCategory",
+      "description": "Category classification for herbal remedies",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "description": { "type": "string", "maxLength": 300 },
+        "icon_name": { "type": "string", "maxLength": 50 }
+      },
+      "required": ["name"]
+    },
+    "RecipeRevision": {
+      "title": "RecipeRevision",
+      "description": "Audit log for recipe changes",
+      "type": "object",
+      "properties": {
+        "recipe_id": { "type": "string" },
+        "action": { "type": "string" },
+        "changed_by": { "type": "string" },
+        "changed_at": { "type": "string" }
+      },
+      "required": ["recipe_id", "action", "changed_by", "changed_at"]
+    }
+  },
+  "firestore": {
+    "/herbal_recipes/{recipeId}": {
+      "schema": { "$ref": "#/entities/HerbalRecipe" },
+      "description": "Collection of all Thai herbal medicine recipes"
+    },
+    "/herbal_categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/HerbalCategory" },
+      "description": "Categories for herbal recipes"
+    },
+    "/recipe_revisions/{revisionId}": {
+      "schema": { "$ref": "#/entities/RecipeRevision" },
+      "description": "Audit log for changes in herbal recipes"
+    }
+  }
+}

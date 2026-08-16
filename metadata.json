@@ -1,0 +1,6 @@
+{
+  "name": "คลังข้อมูลตำรับยาสมุนไพรไทย (Thai Herbal Knowledge Center)",
+  "description": "ฐานข้อมูลตำรับยาสมุนไพรไทย ค้นหา อ่าน และบริหารข้อมูลอย่างเป็นระบบ พร้อมคำเตือนและข้อควรระวังสุขภาพ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
